@@ -206,3 +206,79 @@ Response Body
 ex) `DELETE /api/milestones/fc6dea95-36b7-44f7-bec6-75f2978a72d0`
 
 Response : 204 No Content
+
+## Issue 추가
+
+`POST /api/issues`
+
+Request body
+```json
+{
+    "title" : "[BE] Issue 등록",
+    "comment" : "코멘트",
+    "assigneeIds" : ["e33d0533-db20-4e46-b0d0-61cb2217c09e"],
+    "labelIds" : ["6f5a0331-2d8c-40b8-a869-bd777858d631"],
+    "milestoneId" : "dd3a87c5-b290-4794-9914-29df1f58533d"
+}
+
+```
+
+Response Body
+```json
+{
+    "issue": {
+        "id": 3,
+        "author": {
+            "id": "e33d0533-db20-4e46-b0d0-61cb2217c09e",
+            "nickName": "K",
+            "imageUrl": "https://avatars.githubusercontent.com/u/75236235?v=4",
+            "githubId": "PizzaCola-K",
+            "appleId": null
+        },
+        "title": "[BE] Issue 등록",
+        "createdAt": "2021-06-16T14:21:34.5047137",
+        "labels": [
+            {
+                "id": "6f5a0331-2d8c-40b8-a869-bd777858d631",
+                "name": "documentation",
+                "description": "문서화",
+                "colors": {
+                    "backgroundColor": "#000000",
+                    "textColor": "#FFFFFF"
+                }
+            }
+        ],
+        "assignees": [
+            {
+                "id": "e33d0533-db20-4e46-b0d0-61cb2217c09e",
+                "nickName": "K",
+                "imageUrl": "https://avatars.githubusercontent.com/u/75236235?v=4",
+                "githubId": "PizzaCola-K",
+                "appleId": null
+            }
+        ],
+        "milestone": {
+            "id": "dd3a87c5-b290-4794-9914-29df1f58533d",
+            "title": "제목",
+            "description": "상세 내용",
+            "dueDate": "2021-06-10"
+        },
+        "comments": [
+            {
+                "id": "7ed0f3bb-b139-472e-afe9-a3c3c5b6914d",
+                "issueId": 3,
+                "author": {
+                    "id": "e33d0533-db20-4e46-b0d0-61cb2217c09e",
+                    "nickName": "K",
+                    "imageUrl": "https://avatars.githubusercontent.com/u/75236235?v=4",
+                    "githubId": "PizzaCola-K",
+                    "appleId": null
+                },
+                "createdAt": "2021-06-16T14:21:34.5207118",
+                "content": "코멘트"
+            }
+        ],
+        "open": true
+    }
+}
+```
