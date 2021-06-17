@@ -394,3 +394,51 @@ Response Body
 
 Response Body
 204 NO CONTENT
+
+## Comment 추가
+
+`POST /api/comments`
+
+Request Body
+```json
+{
+  "content" : "내용",
+  "issueId" : 1
+}
+
+```
+
+Response Body
+```json
+{
+  "id" : "uuid",
+  "issueId" : 1,
+  "author" : User,
+  "createdAt" : 시간,
+  "content" : "내용"
+}
+
+```
+
+## Comment 수정
+`PUT /api/comments/id`
+
+Request Body
+```json
+{
+    "content" : "수정사항1",
+    "issueId" : 1
+}
+```
+
+Response Body
+```json
+{
+  "id" : "uuid",
+  "issueId" : 1,
+  "author" : User,
+  "createdAt" : 시간,
+  "content" : "수정사항1"
+}
+
+```
