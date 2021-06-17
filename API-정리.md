@@ -1,5 +1,4 @@
-모든 요청에 Authorization: Bearer {jwt} 헤더 포함해야 합니다. (아직 구현 x)
-
+모든 요청에 Authorization: Bearer {jwt} 헤더 포함해야 합니다. 
 ## User 조회
 
 `GET /api/users`
