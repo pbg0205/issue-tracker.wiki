@@ -1,6 +1,24 @@
 - [Postman 요청 API](https://documenter.getpostman.com/view/14876530/TzeWHTg6)
 - 모든 요청에 Authorization: Bearer {jwt} 헤더 포함해야 합니다.
 
+
+## 로그인
+FE에서 깃허브 로그인 시에 클라이언트에서 보여줄 주소
+
+`https://github.com/login/oauth/authorize?client_id=c39689919134be7915cf&redirect_uri=http://localhost:3000/login`
+
+code를 받아서 서버로 보내주실 주소
+
+`GET /api/login/github/web?code=`
+
+iOS에서 깃허브 로그인 시  주소
+
+`https://github.com/login/oauth/authorize?client_id=8592b1a7529d99516dd5&redirect_uri=issue-tracker://login`
+
+code를 받아서 서버로 보내주실 주소 
+
+`GET /api/login/github/ios?code=`
+
 ## User 조회
 
 `GET /api/users`
