@@ -282,3 +282,114 @@ Response Body
     }
 }
 ```
+
+## Issue 조회
+
+`GET /api/issues`
+
+Response Body
+```json
+{
+  "issues" : [{}, {}]
+}
+```
+
+`GET /api/issues/:issueId`
+
+Response Body
+```json
+{
+  "issue" : {
+  ...
+}
+}
+```
+
+## Issue 수정
+
+타이틀을 수정할 때나, open / close 상태를 수정할 때 사용합니다.
+
+`PUT /api/issues/:issueId`
+
+Request Body
+```json
+{
+  "title": "제목",
+  "open" : true | false
+}
+```
+
+Response Body
+```json
+{
+  "issue": {
+  }
+}
+```
+
+## Issue에 Label 추가
+
+`POST /api/issues/:issueId/labels`
+
+Request Body
+```json
+{
+  "labelId" : "uuid"
+}
+
+```
+
+Response Body
+
+204 NO CONTENT
+
+## Issue에 Label 제거
+
+`DELETE /api/issues/:issueId/labels/:labelId`
+
+Response Body
+
+204 NO CONTENT
+
+## Issue에 Assignee 추가
+
+`POST /api/issues/:issueId/assignees`
+
+Request Body
+```json
+{
+  "assigneeId" : "uuid"
+}
+
+```
+
+Response Body
+204 NO CONTENT
+
+## Issue에 Assignee 제거
+
+`DELETE /api/issues/:issueId/assignees/:assigneeId`
+
+Response Body
+
+204 NO CONTENT
+
+## Label에 Milestone 추가
+
+`POST /api/issues/:issueId/milestone`
+
+```json
+{
+  "milestoneId": "uuid"
+}
+```
+Response Body
+
+204 NO CONTENT
+
+## Label에 Milestone 제거
+
+`DELETE /api/issues/:issueId/milestone`
+
+Response Body
+204 NO CONTENT
