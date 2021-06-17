@@ -373,7 +373,7 @@ Response Body
 
 204 NO CONTENT
 
-## Label에 Milestone 추가
+## Issue에 Milestone 추가
 
 `POST /api/issues/:issueId/milestone`
 
@@ -386,7 +386,7 @@ Response Body
 
 204 NO CONTENT
 
-## Label에 Milestone 제거
+## Issue에 Milestone 제거
 
 `DELETE /api/issues/:issueId/milestone`
 
