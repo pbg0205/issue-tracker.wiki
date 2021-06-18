@@ -1,5 +1,6 @@
 - [Postman 요청 API](https://documenter.getpostman.com/view/14876530/TzeWHTg6)
 - 모든 요청에 Authorization: Bearer {jwt} 헤더 포함해야 합니다.
+- AWS 배포 서버 요청 시, http://3.34.123.59 요청 보내주시면 됩니다!
 
 ## 인덱스
 
