@@ -1,6 +1,42 @@
 - [Postman 요청 API](https://documenter.getpostman.com/view/14876530/TzeWHTg6)
 - 모든 요청에 Authorization: Bearer {jwt} 헤더 포함해야 합니다.
 
+## 인덱스
+
+### User 기능
+- [User 조회](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#user-%EC%A1%B0%ED%9A%8C)
+<br>
+
+### Label 기능
+- [Label 조회](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#label-%EC%A1%B0%ED%9A%8C)
+- [Label 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#label-%EC%B6%94%EA%B0%80)
+- [Label 수정](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#label-%EC%88%98%EC%A0%95)
+- [Label 삭제](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#label-%EC%82%AD%EC%A0%9C)
+<br>
+
+### Milestone 기능
+- [Milestone 조회](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#milestone-%EC%A1%B0%ED%9A%8C)
+- [Milestone 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#milestone-%EC%B6%94%EA%B0%80)
+- [Milestone 수정](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#milestone-%EC%88%98%EC%A0%95)
+- [Milestone 삭제](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#milestone-%EC%82%AD%EC%A0%9C)
+<br>
+
+### Issue 기능
+- [Issue 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue-%EC%B6%94%EA%B0%80)
+- [Issue 조회](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue-%EC%A1%B0%ED%9A%8C)
+- [Issue 수정](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue-%EC%88%98%EC%A0%95)
+- [Issue에 Label 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-label-%EC%B6%94%EA%B0%80)
+- [Issue에 Label 삭제](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-label-%EC%A0%9C%EA%B1%B0)
+- [Issue에 Assignee 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-milestone-%EC%B6%94%EA%B0%80)
+- [Issue에 Assignee 제거](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-assignee-%EC%A0%9C%EA%B1%B0)
+- [Issue에 Milestone 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-milestone-%EC%B6%94%EA%B0%80)
+- [Issue에 Milestone 제거](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-milestone-%EC%A0%9C%EA%B1%B0)
+<br>
+
+### Comment 기능
+- [Comment 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#comment-%EC%B6%94%EA%B0%80)
+- [Comment 수정](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#comment-%EC%88%98%EC%A0%95)
+<br>
 
 ## 로그인
 FE에서 깃허브 로그인 시에 클라이언트에서 보여줄 주소
