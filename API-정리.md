@@ -65,9 +65,11 @@ Response
 {
     "users": [
         {
-            "id": "853ee3ba-cbed-4f44-a586-2b25f1ebaee8",
-            "nickName": "Dami Kim",
-            "imageUrl": "https://avatars.githubusercontent.com/u/56783350?v=4"
+            "id": "e33d0533-db20-4e46-b0d0-61cb2217c09e",
+            "nickName": "K",
+            "imageUrl": "https://avatars.githubusercontent.com/u/75236235?v=4",
+            "githubId": "PizzaCola-K",
+            "appleId": null
         }
     ]
 }
