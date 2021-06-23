@@ -343,6 +343,19 @@ Response Body
 
 `GET /api/issues`
 
+Request Parameter
+```
+author : user.id (UUID),
+assignee : user.id (UUID),
+label : label.name (String) (contain 조건),
+milestone : milestone.title(String) (contain 조건),
+open : issue.open (boolean),
+commentAuthor : user.id (UUID)
+```
+ex)
+
+`GET /api/issues?open=true&commentAuthor=87c64e16-0edc-4e22-8606-ce8dc848a40a&assignee=87c64e16-0edc-4e22-8606-ce8dc848a40a&label=라벨&milestone=마일스톤`
+
 Response Body
 ```json
 {
