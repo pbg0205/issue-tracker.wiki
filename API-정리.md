@@ -512,3 +512,18 @@ Response Body
 }
 
 ```
+
+## 이미지 업로드
+
+`POST /api/images`
+
+Content-Type : multipart/form-data
+
+name : image
+
+response body
+{
+  "image": {
+    "url" : "url"
+  }
+}
