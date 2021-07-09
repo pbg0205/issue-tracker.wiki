@@ -32,6 +32,7 @@
 - [Issue에 Assignee 제거](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-assignee-%EC%A0%9C%EA%B1%B0)
 - [Issue에 Milestone 추가](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-milestone-%EC%B6%94%EA%B0%80)
 - [Issue에 Milestone 제거](https://github.com/pbg0205/issue-tracker/wiki/API-%EC%A0%95%EB%A6%AC#issue%EC%97%90-milestone-%EC%A0%9C%EA%B1%B0)
+- [Issue Filter 기능]()
 <br>
 
 ### Comment 기능
@@ -464,6 +465,37 @@ Response Body
 
 Response Body
 204 NO CONTENT
+
+## Issue Filter 기능
+`GET /api/issues/`
+
+Request Body
+
+```json
+   {
+    "author" : UUID
+    "assignee" : UUID
+    "label" : String
+    "milestone" : String
+    "open" : Boolean
+    "commentAuthor" : UUID
+   }
+```
+
+
+
+Response Body
+
+```json
+{
+  "id" : "uuid",
+  "issueId" : 1,
+  "author" : User,
+  "createdAt" : 시간,
+  "content" : "내용"
+}
+
+```
 
 ## Comment 추가
 
